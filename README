@@ -1,3 +1,8 @@
+# 2025-12-19
+This branch applies the potential patch mentioned in [GCC 97923](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=97923#c6).
+
+---
+
 This directory contains the GNU Compiler Collection (GCC).
 
 The GNU Compiler Collection is free software.  See the files whose
